@@ -1,0 +1,15 @@
+site_name: anndata-omics-bridge
+site_description: AnnData for proteomics, genomics and metabolomics; the AnnData Proteomics Bridge (APB) and its tools.
+site_url: https://anndata-omics-bridge.github.io/
+repo_url: https://github.com/anndata-omics-bridge
+repo_name: anndata-omics-bridge
+docs_dir: docs
+site_dir: public
+
+theme:
+  name: material
+  features:
+    - navigation.top
+
+markdown_extensions:
+  - tables
