@@ -8,6 +8,9 @@ site_dir: public
 
 theme:
   name: material
+  favicon: proteobridge-icon.svg
+  palette:
+    scheme: default
   features:
     - navigation.top
 
